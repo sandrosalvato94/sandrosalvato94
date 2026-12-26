@@ -33,7 +33,6 @@ The projects that go from C down to the gates. More on [the projects page](https
 <!-- BLOG-POST-LIST:START -->
 - 05 Dec 2026 · [How to Use the MyDLX Pipeline Emulator](https://www.alessandrosalvato.com/post/mydlx-pipeline-emulator-user-manual)
 - 03 Dec 2026 · [I Tried Rotating 19 Trading Systems. Doing Nothing Won.](https://www.alessandrosalvato.com/post/rotating-trading-systems-simulation)
-- 26 Nov 2026 · [C in 2026: The Mistakes I Still See in Firmware Code Reviews](https://www.alessandrosalvato.com/post/c-in-2026-the-mistakes-i-still-see-in-firmware-code-reviews)
-<!-- BLOG-POST-LIST:END -->
+- 26 Nov 2026 · [C in 2026: The Mistakes I Still See in Firmware Code Reviews](https://www.alessandrosalvato.com/post/c-in-2026-the-mistakes-i-still-see-in-firmware-code-reviews)<!-- BLOG-POST-LIST:END -->
 
 More at [alessandrosalvato.com/blog](https://www.alessandrosalvato.com/blog).
